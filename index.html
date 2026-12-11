@@ -53,6 +53,14 @@ img{max-width:100%;display:block}
 .su-row input:focus{outline:2px solid #e8be6e;outline-offset:1px}.su-msg{color:#e8be6e;margin-top:10px}
 .masters-h{margin-top:34px}.masters{max-width:62ch;opacity:.92}
 .bgrid figure img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:6px;margin:0 0 12px;border:1px solid rgba(232,190,110,.18)}
+.gear .ggrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.gear figure{margin:0;padding:12px;border:1px solid rgba(232,190,110,.18);border-radius:8px;background:rgba(255,255,255,.02)}
+.gear figure img{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:10px}
+.gear figcaption{font-family:Cinzel,serif;color:#f2c46a;font-size:1.05rem}.gear figure p{margin:.3em 0 0;opacity:.85}
+.gear .tiers{display:grid;grid-template-columns:repeat(3,1fr);max-width:640px;white-space:nowrap;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;opacity:.75;margin-top:14px}
+.gear .tiers span:nth-child(2){text-align:center;color:#6aa8ff}.gear .tiers span:nth-child(3){text-align:right;color:#ff9a3c}
+@media(max-width:1000px){.gear .ggrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gear .ggrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -69,7 +77,7 @@ nav .links a:hover{color:var(--lamp)}
 <nav><div class="wrap">
   <a class="mark" href="#top">Lampsworn</a>
   <div class="links">
-    <a href="#world">The world</a><a href="#play">How it plays</a><a href="#systems">Systems</a><a href="#realms">Realms</a><a href="#bestiary">Bestiary</a><a href="#gallery">Screenshots</a><a href="#hall">Hall of Lights</a><a href="#roadmap">Roadmap</a><a href="#voice">Your voice</a><a href="#press">Press</a><a href="devlog.html">Devlog</a>
+    <a href="#world">The world</a><a href="#play">How it plays</a><a href="#systems">Systems</a><a href="#realms">Realms</a><a href="#bestiary">Bestiary</a><a href="#gear">Gear</a><a href="#gallery">Screenshots</a><a href="#hall">Hall of Lights</a><a href="#roadmap">Roadmap</a><a href="#voice">Your voice</a><a href="#press">Press</a><a href="devlog.html">Devlog</a>
   </div>
 </div></nav>
 
@@ -238,6 +246,22 @@ nav .links a:hover{color:var(--lamp)}
 .gal button{min-width:48px;min-height:44px;border-radius:4px;border:1px solid var(--line);background:var(--bg2);color:var(--frost);font:700 18px Cinzel,serif;cursor:pointer}
 .gal button:hover{border-color:var(--lamp)}
 </style>
+<section class="band gear" id="gear"><div class="wrap">
+  <h2>Gear worth the risk</h2>
+  <p>Gear drops at five rarities, from Common to Legendary, with more stats rolled as it climbs. The rarer the drop, the grander it looks: every weapon design has three versions, and you can see which one you found the moment it hits the ground.</p>
+  <p class="tiers"><span>Common &amp; Uncommon</span><span>Rare &amp; Epic</span><span>Legendary</span></p>
+  <div class="ggrid">
+    <figure><img src="img/gear/card_Sword1.jpg" alt="Greatswords: three versions, plain to legendary" width="720" height="480" loading="lazy"><figcaption>Greatswords</figcaption><p>Two-handed, with heavier hits than a one-handed blade.</p></figure>
+    <figure><img src="img/gear/card_Sword4.jpg" alt="Swords: three versions, plain to legendary" width="720" height="480" loading="lazy"><figcaption>Swords</figcaption><p>The fastest melee weapon. Pair it with a shield.</p></figure>
+    <figure><img src="img/gear/card_AxeEvolving1.jpg" alt="Axes: three versions, plain to legendary" width="720" height="480" loading="lazy"><figcaption>Axes</figcaption><p>The hardest-hitting melee weapon, with extra critical chance.</p></figure>
+    <figure><img src="img/gear/card_Mace1.jpg" alt="Maces: three versions, plain to legendary" width="720" height="480" loading="lazy"><figcaption>Maces</figcaption><p>Two-handed and heavy. Every hit staggers.</p></figure>
+    <figure><img src="img/gear/card_Hammer1.jpg" alt="Warhammers: three versions, plain to legendary" width="720" height="480" loading="lazy"><figcaption>Warhammers</figcaption><p>Maces' bigger cousins. Slow, huge, staggering hits.</p></figure>
+    <figure><img src="img/gear/card_Bow2.jpg" alt="Bows: three versions, plain to legendary" width="720" height="480" loading="lazy"><figcaption>Bows</figcaption><p>Quick shots and volleys from the edge of your light.</p></figure>
+    <figure><img src="img/gear/card_Crossbow1.jpg" alt="Crossbows: three versions, plain to legendary" width="720" height="480" loading="lazy"><figcaption>Crossbows</figcaption><p>Slower, harder bolts that pierce through the first target.</p></figure>
+    <figure><img src="img/gear/card_Staff3.jpg" alt="Staves: three versions, plain to legendary" width="720" height="480" loading="lazy"><figcaption>Staves</figcaption><p>Bigger spell areas for fire, ice, lightning and wind.</p></figure>
+    <figure><img src="img/gear/card_Shield1.jpg" alt="Shields: three versions, plain to legendary" width="720" height="480" loading="lazy"><figcaption>Shields</figcaption><p>Off-hand protection for one-handed fighters.</p></figure>
+  </div>
+</div></section>
 <section class="band gal" id="gallery"><div class="wrap">
   <h2>Screenshots</h2>
   <p class="note">Captured in the current pre-alpha build. Things will look better as development continues.</p>
