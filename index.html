@@ -10,15 +10,15 @@
 
 <meta charset="utf-8">
 <title>Lampsworn</title>
-<meta name="claude:search" content="Official website for Lampsworn, a dark-fantasy survival looter action RPG where your lantern is your life. Read the lore, see screenshots, learn the systems, follow the roadmap and the Hall of Lights leaderboard. Night-blue page lit by warm lantern light, like an illuminated chronicle.">
+<meta name="claude:search" content="Official website for Lampsworn, a dark-fantasy survival looter action RPG where your lantern is your lifeline. Read the lore, see screenshots, learn the systems, follow the roadmap and the Hall of Lights leaderboard. Night-blue page lit by warm lantern light, like an illuminated chronicle.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="artifact-thumbnail" href="img/hero.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon_32.png">
 <link rel="apple-touch-icon" href="img/icon_180.png">
-<meta name="description" content="Lampsworn is a dark-fantasy survival looter where your lantern is your life. Relight lighthouses, break the seal on each realm's master, and rebuild the last town under a sealed sky.">
+<meta name="description" content="Lampsworn is a dark-fantasy survival looter where your lantern is your lifeline. Relight lighthouses, break the seal on each realm's master, and rebuild the last town under a sealed sky.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lampsworn">
-<meta property="og:description" content="A dark-fantasy survival looter. Your lantern is your life.">
+<meta property="og:description" content="A dark-fantasy survival looter. Your lantern is your lifeline.">
 <meta property="og:image" content="https://lampsworn.com/img/social.jpg">
 <meta property="og:url" content="https://lampsworn.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -48,6 +48,9 @@ img{max-width:100%;display:block}
 .btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--lamp2);outline-offset:3px}
 .note{font-size:14px;color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.signup{margin-top:22px}.signup label{display:block;margin-bottom:8px;opacity:.9}
+.su-row{display:flex;gap:10px;flex-wrap:wrap}.su-row input{flex:1 1 220px;padding:12px 14px;border-radius:6px;border:1px solid rgba(232,190,110,.45);background:rgba(0,0,0,.35);color:inherit;font:inherit}
+.su-row input:focus{outline:2px solid #e8be6e;outline-offset:1px}.su-msg{color:#e8be6e;margin-top:10px}
 </style>
 </head>
 <body>
@@ -85,7 +88,7 @@ nav .links a:hover{color:var(--lamp)}
     <h1>Lampsworn</h1>
     <p class="tag">A dark-fantasy survival looter. The dark is everywhere. Your lantern is the only light you can trust.</p>
     <div class="row">
-      <a class="btn" href="#follow">Wishlist on Steam</a>
+      <a class="btn" href="#follow">Get playtest access</a>
       <a class="btn ghost" href="https://discord.gg/SqKneypVB7">Join the Discord</a>
     </div>
     <span class="status">Pre-alpha. Free Steam Playtest planned for early 2027. Windows PC.</span>
@@ -140,8 +143,8 @@ nav .links a:hover{color:var(--lamp)}
   </div>
   <div class="oil">
     <div>
-      <h3>Your light is your life</h3>
-      <p>Your lantern burns oil the whole time you're out. As it drains, the light shrinks, the dark closes in and the things in it get bolder. Some of them come for the oil itself. Blizzards swallow your light; storms throw lightning you can lure enemies into.</p>
+      <h3>Your lantern is your lifeline</h3>
+      <p>You have health like any action RPG. Your lantern is the other thing keeping you alive: it burns oil the whole time you're out. As it drains, the light shrinks, the dark closes in and the things in it get bolder. Some of them come for the oil itself. Blizzards swallow your light; storms throw lightning you can lure enemies into.</p>
       <p>Die, and your gear stays where you fell. Race the clock back to your grave to claim it before the dark does.</p>
     </div>
     <div>
@@ -299,6 +302,23 @@ nav .links a:hover{color:var(--lamp)}
       <span class="btn ghost" aria-disabled="true">Steam page: coming soon</span>
       <a class="btn" href="https://discord.gg/SqKneypVB7">Join the Discord</a>
     </div>
+    <form hidden class="signup" id="signup" action="https://app.kit.com/forms/KIT_FORM_ID/subscriptions" method="post">
+      <label for="su-email">Get an email when the free Playtest opens. No spam, a few emails a year.</label>
+      <div class="su-row">
+        <input id="su-email" name="email_address" type="email" required placeholder="you@example.com" autocomplete="email">
+        <button class="btn" type="submit">Notify me</button>
+      </div>
+      <p class="su-msg" id="su-msg" hidden>Almost done: check your inbox and click the confirm link.</p>
+    </form>
+    <script>
+    document.getElementById('signup').addEventListener('submit',function(e){
+      e.preventDefault();var f=e.target;
+      fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).finally(function(){
+        f.querySelector('.su-row').hidden=true;document.getElementById('su-msg').hidden=false;
+        if(window.gtag)gtag('event','sign_up',{method:'playtest_email'});
+      });
+    });
+    </script>
   </div>
 </div></section>
 
@@ -320,7 +340,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
     <tr><th>Status</th><td>Pre-alpha. Free Steam Playtest planned for early 2027.</td></tr>
     <tr><th>Price</th><td>To be announced</td></tr>
     <tr><th>Engine</th><td>Godot 4</td></tr>
-    <tr><th>Pitch</th><td>A lantern-lit action RPG where light is your health bar, your map and your lifeline. Relight lighthouses, break the seal on each realm's master, and rebuild the last town under a sealed sky.</td></tr>
+    <tr><th>Pitch</th><td>A lantern-lit action RPG where your lantern is your lifeline: the less oil it has, the smaller your light and the bolder the dark. Relight lighthouses, break the seal on each realm's master, and rebuild the last town under a sealed sky.</td></tr>
     <tr><th>Logos</th><td><a href="img/press/logo_1280x720.png">Logo, transparent PNG</a> · <a href="img/press/logo_wide.png">Wide logo, transparent PNG</a> · <a href="img/press/logo_on_dark.png">Logo on dark</a></td></tr>
     <tr><th>Contact</th><td>Press and creator keys: email address coming with the Steam page.</td></tr>
   </table></div>
