@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lampsworn</title>
+<meta name="claude:search" content="Official website for Lampsworn, a dark-fantasy survival looter action RPG where your lantern is your life. Read the lore, see screenshots, learn the systems, follow the roadmap and the Hall of Lights leaderboard. Night-blue page lit by warm lantern light, like an illuminated chronicle.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="artifact-thumbnail" href="img/hero.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon_32.png">
+<link rel="apple-touch-icon" href="img/icon_180.png">
+<meta name="description" content="Lampsworn is a dark-fantasy survival looter where your lantern is your life. Relight lighthouses, break the seal on each realm's master, and rebuild the last town under a sealed sky.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lampsworn">
+<meta property="og:description" content="A dark-fantasy survival looter. Your lantern is your life.">
+<meta property="og:image" content="https://lampsworn.com/img/social.jpg">
+<meta property="og:url" content="https://lampsworn.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a game's home, hushed and lantern-lit, a poster at night
+   IDEA a watchman's chronicle read by lantern: warm pools of light on deep night snow
+   PICTURE the game itself, full bleed, with a breathing lantern glow over the title
+   COLOUR night #0a1019, frost #d6e4f0, lantern amber #f2b04a, ember #e0603a for danger
+   TYPE Cinzel (the game's own lettering) + Alegreya
+   LAYOUT screenshot full bleed, title bottom-left in its dark corner; bands below; phone stacks */
+:root{color-scheme:dark;--bg:#0a1019;--bg2:#101a27;--bg3:#16222f;--ink:#e6edf4;--mute:#a9b8c6;--frost:#d6e4f0;--lamp:#f2b04a;--lamp2:#ffd890;--ember:#e0603a;--line:#26364a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Alegreya,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,44px);color:var(--lamp2)}
+h3{font-size:20px;color:var(--frost)}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--lamp)}
+img{max-width:100%;display:block}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:4px;font:700 15px Cinzel,serif;text-decoration:none;border:1px solid var(--lamp);color:var(--bg);background:var(--lamp)}
+.btn.ghost{background:transparent;color:var(--lamp)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--lamp2);outline-offset:3px}
+.note{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(10,16,25,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav .mark{font:900 20px Cinzel,serif;color:var(--lamp2);text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{color:var(--frost);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--lamp)}
+@media(max-width:700px){nav .links{gap:12px;font-size:14px;width:100%;overflow-x:auto;flex-wrap:nowrap}nav .links a{flex:none}}
+</style>
+<nav><div class="wrap">
+  <a class="mark" href="#top">Lampsworn</a>
+  <div class="links">
+    <a href="#world">The world</a><a href="#play">How it plays</a><a href="#systems">Systems</a><a href="#realms">Realms</a><a href="#bestiary">Bestiary</a><a href="#gallery">Screenshots</a><a href="#hall">Hall of Lights</a><a href="#roadmap">Roadmap</a><a href="#voice">Your voice</a><a href="#press">Press</a><a href="devlog.html">Devlog</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{position:relative;min-height:min(92svh,880px);display:grid;align-items:end;background:#05080d url(img/hero.jpg) center/cover no-repeat;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,8,13,.15) 0%,rgba(5,8,13,.25) 45%,rgba(10,16,25,.96) 100%),linear-gradient(90deg,rgba(5,8,13,.75) 0%,rgba(5,8,13,0) 60%)}
+.glow{position:absolute;left:clamp(10px,8vw,120px);bottom:clamp(140px,22vh,260px);width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(242,176,74,.42) 0%,rgba(242,176,74,.12) 40%,rgba(242,176,74,0) 70%);z-index:-1;animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.12);opacity:.75}}
+.hero .wrap{width:100%;padding:0 max(5vw,16px) clamp(32px,6vh,64px)}
+.hero h1{font-size:clamp(52px,9vw,120px);color:var(--lamp2);margin:0;text-shadow:0 2px 30px rgba(0,0,0,.7)}
+.hero .tag{font-size:clamp(19px,2.2vw,24px);color:var(--frost);max-width:34ch;margin:.4em 0 1.2em}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.status{display:inline-block;margin-top:18px;font-size:15px;color:var(--mute);border-left:2px solid var(--lamp);padding-left:10px}
+</style>
+<header class="hero" id="top">
+  <div class="glow"></div>
+  <div class="wrap">
+    <h1>Lampsworn</h1>
+    <p class="tag">A dark-fantasy survival looter. The dark is everywhere. Your lantern is the only light you can trust.</p>
+    <div class="row">
+      <a class="btn" href="#follow">Wishlist on Steam</a>
+      <a class="btn ghost" href="#follow">Join the Discord</a>
+    </div>
+    <span class="status">Pre-alpha. Free Steam Playtest planned for early 2027. Windows PC.</span>
+  </div>
+</header>
+
+<style>
+.world{background:var(--bg)}
+.world .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:start}
+.world blockquote{margin:0;padding:22px 24px;background:var(--bg2);border:1px solid var(--line);border-radius:6px;font-style:italic;color:var(--frost)}
+.world blockquote b{display:block;font:700 14px Cinzel,serif;font-style:normal;color:var(--lamp);margin-top:10px}
+.world .quotes{display:grid;gap:16px}
+@media(max-width:860px){.world .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band world" id="world"><div class="wrap">
+  <div>
+    <h2>The last town under a sealed sky</h2>
+    <p>Long ago the Circle of Mages bound something ancient beneath the world and raised a barrier to keep it there. No one gets out. The Circle scattered, and their relic, the Lantern Seal, was broken into twelve pieces and hidden in the realms beyond.</p>
+    <p>Slopsville is the last town standing, built over the Wellspring, a source of power under the market square. Magister Orrin, its last archivist, wakes the Wellspring Gate for you. Every realm it opens is one way: the plinth cracks behind you, and only the fall of that realm's master opens the road home.</p>
+    <p>You are Lampsworn. You walk into the dark with a lantern, find the scattered Circle, learn a piece of the truth from each, and carry the Seal home one shard at a time. The deeper you go, the less the story looks like the one the town tells.</p>
+  </div>
+  <div class="quotes">
+    <blockquote>"You carry a lantern into the dark? Then you are mad or sent. We bound something under this world, traveller. Something that is waking."<b>Sister Wen of the Tides, Drowned Harbor</b></blockquote>
+    <blockquote>"Up here you can see the barrier breathe. It is weaker every year."<b>Ranger Ysolde, Thornspire Heights</b></blockquote>
+    <blockquote>"We did not seal a beast. We sealed a light."<b>Archivist Pell, Sunken Vaults</b></blockquote>
+  </div>
+</div></section>
+
+<style>
+.play{background:var(--bg2)}
+.loop{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:28px;counter-reset:s}
+.loop div{position:relative;padding:22px 18px 22px;border-top:3px solid var(--lamp);background:var(--bg3)}
+.loop div+div{border-left:1px solid var(--line)}
+.loop h3{font-size:18px;margin-bottom:.4em}
+.loop p{font-size:16px;color:var(--mute);margin:0}
+.oil{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.meter{height:22px;border-radius:11px;background:#1b2635;border:1px solid var(--line);overflow:hidden}
+.meter i{display:block;height:100%;width:62%;background:linear-gradient(90deg,#a85b1f,var(--lamp),var(--lamp2));animation:drain 9s ease-in-out infinite alternate}
+@keyframes drain{to{width:18%}}
+.meter-l{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.loop{grid-template-columns:minmax(0,1fr)}.loop div+div{border-left:0;border-top:1px solid var(--line)}.oil{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band play" id="play"><div class="wrap">
+  <h2>How a run plays</h2>
+  <p>Each trip out is a loop you'll learn to love and fear. Plan in town, push into a realm, get out alive with more than you brought.</p>
+  <div class="loop">
+    <div><h3>Prepare</h3><p>Stock oil and potions, train at the Hall of Arms, craft at the smithy, take bounties from the notice board.</p></div>
+    <div><h3>Descend</h3><p>Step through the Wellspring Gate. The way back closes behind you.</p></div>
+    <div><h3>Relight</h3><p>Fight to the realm's lighthouses. Light enough of them and the ward around the master's arena breaks.</p></div>
+    <div><h3>Slay the master</h3><p>Every realm ends in a boss fight that opens the road home and gives up a shard of the Seal.</p></div>
+    <div><h3>Rebuild</h3><p>Spend what you carried home on the town itself: a better forge, brighter streets, a bigger vault.</p></div>
+  </div>
+  <div class="oil">
+    <div>
+      <h3>Your light is your life</h3>
+      <p>Your lantern burns oil the whole time you're out. As it drains, the light shrinks, the dark closes in and the things in it get bolder. Some of them come for the oil itself. Blizzards swallow your light; storms throw lightning you can lure enemies into.</p>
+      <p>Die, and your gear stays where you fell. Race the clock back to your grave to claim it before the dark does.</p>
+    </div>
+    <div>
+      <div class="meter" role="img" aria-label="Lantern oil draining"><i></i></div>
+      <div class="meter-l"><span>Empty: darkness</span><span>Lantern oil</span><span>Full</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sys .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin-top:24px}
+.sys article{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:20px}
+.sys article h3{color:var(--lamp2);margin-bottom:.35em}
+.sys article p{font-size:16px;color:var(--mute);margin:0}
+.sys .big{font:900 clamp(30px,4vw,42px) Cinzel,serif;color:var(--lamp);float:right;margin:-4px 0 0 10px;line-height:1}
+</style>
+<section class="band sys" id="systems"><div class="wrap">
+  <h2>What's already in the game</h2>
+  <p>Lampsworn is in pre-alpha, but it is already deep. Everything below is built and playable today.</p>
+  <div class="grid">
+    <article><span class="big">4</span><h3>Combat styles</h3><p>No locked class: your weapon is your build. Melee, Ranged and Magic (fire, ice, lightning, wind and earth on keys 2 to 6) each have a skill tree that grows as you fight, and Holy weapons heal.</p></article>
+    <article><span class="big">10</span><h3>Realms</h3><p>From the Drowned Harbor to the Emberdeep Mines. Each has its own creatures, weather, music, boss and a piece of the story.</p></article>
+    <article><span class="big">12</span><h3>Legendary powers</h3><p>Searing Light, Storm Choir, Ferryman's Toll, Wickfeeder and more. Legendaries change how you play, not just your numbers.</p></article>
+    <article><span class="big">5</span><h3>Armour sets</h3><p>Lamplighter's Vigil, Tidewarden's Plate, Fogstalker's Garb, Emberweave and Saint's Mercy, with 2-piece and 4-piece bonuses.</p></article>
+    <article><span class="big">9</span><h3>Professions</h3><p>Woodcutting, Mining, Skinning and Harvesting feed Blacksmithing, Leatherworking, Tailoring, Jewelcrafting and Fletching. Fishing and farming too.</p></article>
+    <article><span class="big">27</span><h3>Town upgrades</h3><p>Nine town projects, three tiers each. Fund them and watch the forge, lamps, fountain, inn and chapel actually get built.</p></article>
+    <article><h3>Champions</h3><p>Pack leaders roll affixes: Frenzied, Stoneskin, Undying, Molten, Stormcaller, Frostbound, and the Lantern-eater that drinks your oil.</p></article>
+    <article><h3>Living realms</h3><p>Lost villagers to lead home, caravans under attack, buried caches only your lantern reveals, bricked-up alcoves, hidden cellars and sealed crypts.</p></article>
+    <article><h3>The Deep</h3><p>Past depth 10 every realm rolls modifiers that bend the rules. How deep can you go before the light gives out?</p></article>
+    <article><h3>A town that remembers</h3><p>Shopkeepers comment on your gear and kills, a crier reads the news, rescued villagers move into town, and bounties refresh on the board.</p></article>
+    <article><h3>Horses and companions</h3><p>Tame a wild horse out past the wall and ride it home. Hire mercenaries, kit them out from your own bag, and hear them bark at what you're doing.</p></article>
+    <article><h3>Co-op</h3><p>Play with a friend. Network co-op is in early testing now; easy online play is on the roadmap.</p></article>
+  </div>
+</div></section>
+
+<style>
+.realms{background:var(--bg2)}
+.rl{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media(max-width:1100px){.rl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rl{grid-template-columns:minmax(0,1fr)}}
+.rl li{padding:14px 16px;background:var(--bg3);border-left:3px solid var(--c,var(--lamp));border-radius:3px}
+.rl b{display:block;font:700 16px Cinzel,serif;color:var(--frost)}
+.rl small{font-size:13px;color:var(--c,var(--lamp))}
+.rl p{font-size:15.5px;color:var(--ink);margin:.35em 0 .5em}
+.rl span{font-size:14px;color:var(--mute)}
+</style>
+<section class="band realms" id="realms"><div class="wrap">
+  <h2>Ten realms behind the Gate</h2>
+  <p>Each realm is a hub-and-spoke wild: a crossroads at the centre, roads out to lighthouses, villages and secrets, and the master's arena sealed somewhere at the end of one spoke.</p>
+  <ul class="rl" id="realmList"></ul>
+</div></section>
+
+
+<style>
+.beasts .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.beasts figure{margin:0;padding:16px 18px;background:var(--bg2);border:1px solid var(--line);border-radius:6px}
+.beasts figcaption{font:700 16px Cinzel,serif;color:var(--lamp2);margin-bottom:.3em}
+.beasts p{font-size:15.5px;color:var(--mute);margin:0;font-style:italic}
+@media(max-width:1000px){.beasts .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.beasts .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band beasts" id="bestiary"><div class="wrap">
+  <h2>What waits in the dark</h2>
+  <p>Every creature you kill fills a page of the bestiary, written in the words of the townsfolk who survived them.</p>
+  <div class="grid">
+    <figure><figcaption>The Drowned</figcaption><p>"The harbor dead. They walk because the tide won't keep them."</p></figure>
+    <figure><figcaption>Lantern Thieves</figcaption><p>"Living men gone feral in the dark. They crave your oil."</p></figure>
+    <figure><figcaption>Bone Brutes</figcaption><p>"What the barrier makes of soldiers. Heavy, slow, angry."</p></figure>
+    <figure><figcaption>Wisps</figcaption><p>"Made of darkness. Only lantern light makes them solid."</p></figure>
+    <figure><figcaption>Golems</figcaption><p>"Stone given a grudge. Hit it from behind; the front is all armour."</p></figure>
+    <figure><figcaption>Slimes</figcaption><p>"It splits when you cut it. Burn it instead."</p></figure>
+    <figure><figcaption>Skulls</figcaption><p>"A skull that remembers laughing. It drinks your light."</p></figure>
+    <figure><figcaption>The Drowned King</figcaption><p>"Master of the harbor. He holds the Tide Shard."</p></figure>
+  </div>
+</div></section>
+<style>
+.gal{background:#070b12}
+.gal .strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-top:24px}
+.gal figure{flex:0 0 min(88%,860px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:var(--bg2)}
+.gal figcaption{font-size:15px;color:var(--mute);margin-top:8px}
+.gal .ctl{display:flex;gap:10px;margin-top:12px}
+.gal button{min-width:48px;min-height:44px;border-radius:4px;border:1px solid var(--line);background:var(--bg2);color:var(--frost);font:700 18px Cinzel,serif;cursor:pointer}
+.gal button:hover{border-color:var(--lamp)}
+</style>
+<section class="band gal" id="gallery"><div class="wrap">
+  <h2>Screenshots</h2>
+  <p class="note">Captured in the current pre-alpha build. Things will look better as development continues.</p>
+  <div class="strip" id="strip" tabindex="0" aria-label="Screenshots, scroll sideways"></div>
+  <div class="ctl"><button id="prev" aria-label="Previous screenshot">&#8249;</button><button id="next" aria-label="Next screenshot">&#8250;</button></div>
+</div></section>
+
+<style>
+.hall{background:var(--bg2)}
+.boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.board{background:var(--bg3);border:1px solid var(--line);border-radius:6px;padding:18px 18px 8px}
+.board h3{font-size:17px;color:var(--lamp2)}
+.board ol{margin:0;padding:0;list-style:none}
+.board li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+.board li b{font-weight:500;color:var(--frost)}
+.board .empty{color:var(--mute);font-style:italic}
+</style>
+<section class="band hall" id="hall"><div class="wrap">
+  <h2>Hall of Lights</h2>
+  <p>The game already keeps your personal bests: deepest realm, longest kill streak, hardest hit and fastest realm-master kills. With the Steam Playtest they go global as Season 0. Until then, every slot is waiting for a name.</p>
+  <div class="boards" id="boards"></div>
+</div></section>
+
+<style>
+.road ol{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.road ol>li{padding:20px 18px;border-top:3px solid var(--line);position:relative}
+.road ol>li.now{border-top-color:var(--lamp)}
+.road ol>li::before{content:"";position:absolute;top:-9px;left:18px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--line)}
+.road ol>li.now::before{border-color:var(--lamp);background:var(--lamp)}
+.road h3{font-size:18px}
+.road .when{font-size:14px;color:var(--lamp)}
+.road ul{margin:.4em 0 0;padding-left:18px;color:var(--mute);font-size:16px;list-style:disc}
+@media(max-width:860px){.road ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band road" id="roadmap"><div class="wrap">
+  <h2>Roadmap</h2>
+  <p>Dates are targets, not promises. Player feedback decides the order of everything after the Playtest.</p>
+  <ol>
+    <li class="now"><span class="when">Now</span><h3>Pre-alpha</h3><ul><li>Core loop, 4 classes, 10 realms</li><li>Town upgrades, bounties, secrets</li><li>Crash reports and feedback tools</li></ul></li>
+    <li><span class="when">Early 2027</span><h3>Steam Playtest</h3><ul><li>Free, in waves of players</li><li>Steam achievements and cloud saves</li><li>Hall of Lights Season 0</li></ul></li>
+    <li><span class="when">After the Playtest</span><h3>Early Access</h3><ul><li>Easy online co-op</li><li>Full controller menus and Steam Deck support</li><li>Balance from your feedback</li></ul></li>
+    <li><span class="when">Later</span><h3>Beyond the barrier</h3><ul><li>Mounted travel between realms</li><li>Realms past the Seal</li><li>Mac version</li></ul></li>
+  </ol>
+</div></section>
+
+<style>
+.voice{background:var(--bg2)}
+.voice .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{background:var(--bg3);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.steps b{color:var(--lamp2);font-family:Cinzel,serif}
+#follow{scroll-margin-top:80px}
+@media(max-width:860px){.voice .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band voice" id="voice"><div class="wrap">
+  <div>
+    <h2>Built with the people who play it</h2>
+    <p>Lampsworn is made by one developer, and every Playtest player is part of the team. Here's how what you say turns into changes in the game.</p>
+    <ul class="steps">
+      <li><b>In game:</b> press F8 anywhere to send a note. It attaches a screenshot, your build number and where you were, so bugs get fixed fast.</li>
+      <li><b>Discord:</b> bug reports, ideas and build talk, read every day.</li>
+      <li><b>Steam discussions:</b> once the Playtest opens.</li>
+      <li><b>Every month:</b> a devlog here listing what changed because of your feedback.</li>
+    </ul>
+  </div>
+  <div id="follow">
+    <h2>Follow the light</h2>
+    <p>The Steam page and the Discord server go live in the next few weeks. Wishlisting on Steam is the single biggest thing you can do to help a small game get seen.</p>
+    <div class="row" style="display:flex;gap:12px;flex-wrap:wrap">
+      <span class="btn ghost" aria-disabled="true">Steam page: coming soon</span>
+      <span class="btn ghost" aria-disabled="true">Discord: coming soon</span>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.press table{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}
+.press th,.press td{text-align:left;padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+.press th{width:12em;color:var(--lamp2);font:700 15px Cinzel,serif}
+footer{padding:32px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+</style>
+<section class="band press" id="press"><div class="wrap">
+  <h2>Press kit</h2>
+  <div class="scroll"><table>
+    <tr><th>Title</th><td>Lampsworn</td></tr>
+    <tr><th>Developer</th><td>Igor Anderson, independent (Tampa, Florida)</td></tr>
+    <tr><th>Website</th><td>lampsworn.com</td></tr>
+    <tr><th>Genre</th><td>Dark-fantasy survival looter, action RPG</td></tr>
+    <tr><th>Platform</th><td>Windows PC (Steam). Steam Deck support planned.</td></tr>
+    <tr><th>Status</th><td>Pre-alpha. Free Steam Playtest planned for early 2027.</td></tr>
+    <tr><th>Price</th><td>To be announced</td></tr>
+    <tr><th>Engine</th><td>Godot 4</td></tr>
+    <tr><th>Pitch</th><td>A lantern-lit action RPG where light is your health bar, your map and your lifeline. Relight lighthouses, break the seal on each realm's master, and rebuild the last town under a sealed sky.</td></tr>
+    <tr><th>Logos</th><td><a href="img/press/logo_1280x720.png">Logo, transparent PNG</a> · <a href="img/press/logo_wide.png">Wide logo, transparent PNG</a> · <a href="img/press/logo_on_dark.png">Logo on dark</a></td></tr>
+    <tr><th>Contact</th><td>Press and creator keys: email address coming with the Steam page.</td></tr>
+  </table></div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Lampsworn. A game by Igor Anderson. lampsworn.com</span>
+  <span>Third-party art and audio credits are listed in the game's credits screen.</span>
+</div></footer>
+
+<script>
+{
+  const realms=[
+    ["Drowned Harbor","Sister Wen of the Tides","The Drowned King","#5f86b8","The Gate hums for the first time in a hundred years. Find Sister Wen, and bring down the king who drowned her city."],
+    ["Ashen Wood","Brother Corvin the Ember","The Cinder Matriarch","#c2662f","A burnt forest that never stops smouldering. Corvin went in to keep the fire from spreading. Nobody heard from him again."],
+    ["Frostbound Reach","Magistra Ilse the Still","The Hollow Warden","#9cc8e6","Snow without end. Ilse froze the Reach solid to hold a breach shut. The ice is cracking."],
+    ["Bone Wastes","Old Thessaly","The Ossuary Titan","#cbb894","A desert of bones, every one a soldier from the war that raised the barrier. Thessaly counts them still."],
+    ["Sunken Vaults","Archivist Pell","The Ledger Wyrm","#6c8f86","Flooded tunnels under the old capital, where Pell hid the Circle's records. No lighthouse down here: find the rune shrines."],
+    ["Thornspire Heights","Ranger Ysolde","The Briar Colossus","#6e8a4a","Mountains of thorn and stone, climbing toward the barrier itself. Ysolde watches the wall from the highest peak."],
+    ["Mirefen","The Twins, Aud and Edda","The Bog Hag Mother","#5c7a52","Black water to the knee, deeper further in. The Twins never agreed on anything except this place."],
+    ["Glasswind Steppe","Sir Callum the Unbroken","The Storm Herald","#a8b5c9","Open grassland under a sky that cracks with lightning. Callum was the Circle's sword. He will test you before he talks."],
+    ["The Undercroft","Mother Agathe","???","#7a6a8f","Catacombs beneath the chapel, older than the town. Agathe has kept the vigil here for a hundred years."],
+    ["Emberdeep Mines","Master Hollis","???","#d0532c","The deepest mines in the world, still burning. Hollis was the Circle's smith. He dug down to reach the light below."]
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById("realmList").innerHTML=realms.map((r,i)=>`<li style="--c:${r[3]}"><small>Realm ${i+1}</small><b>${esc(r[0])}</b><p>${esc(r[4])}</p><span>Circle: ${esc(r[1])}<br>Master: ${r[2]==="???"?"kept secret":esc(r[2])}</span></li>`).join("");
+
+  const shots=[
+    ["img/town_0.jpg","Slopsville's market square at dusk. Every stall sells something you'll want."],
+    ["img/town_1.jpg","The square's great tree, lit for the longest night."],
+    ["img/realm_0.jpg","Out past the Gate, your lantern is all the light there is."],
+    ["img/realm_1.jpg","Champions lead packs with deadly affixes."],
+    ["img/realm_2.jpg","A relit lighthouse pushes the dark back."],
+    ["img/ui_0.jpg","Legendary powers and armour sets change how you fight."],
+    ["img/ui_1.jpg","The notice board: bounties and town projects."]
+  ];
+  const strip=document.getElementById("strip");
+  strip.innerHTML=shots.map(s=>`<figure><img src="${s[0]}" alt="${esc(s[1])}" onerror="this.closest('figure').remove()"><figcaption>${esc(s[1])}</figcaption></figure>`).join("");
+  const step=d=>{const f=strip.querySelector("figure");if(!f)return;strip.scrollBy({left:d*(f.offsetWidth+14),behavior:"smooth"})};
+  document.getElementById("prev").addEventListener("click",()=>step(-1));
+  document.getElementById("next").addEventListener("click",()=>step(1));
+  strip.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+
+  const boards=[["Deepest realm","depth"],["Longest kill streak","kills"],["Hardest hit","damage"],["Fastest Drowned King","time"]];
+  document.getElementById("boards").innerHTML=boards.map(b=>`<div class="board"><h3>${esc(b[0])}</h3><ol>${[1,2,3,4,5].map(n=>`<li><b>${n}.</b><span class="empty">Unclaimed</span><span>${esc(b[1])}</span></li>`).join("")}</ol></div>`).join("");
+}
+</script>
+</body>
+</html>

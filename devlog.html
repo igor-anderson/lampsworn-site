@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lampsworn devlog</title>
+<meta name="claude:search" content="Development log for Lampsworn, a dark-fantasy survival looter. First entry covers the journey from a browser prototype to a Godot pre-alpha with 70 builds. Night-blue lantern-lit article page.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon_32.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a game's home, hushed and lantern-lit, a poster at night
+   IDEA a watchman's chronicle read by lantern: warm pools of light on deep night snow
+   PICTURE the game itself, full bleed, with a breathing lantern glow over the title
+   COLOUR night #0a1019, frost #d6e4f0, lantern amber #f2b04a, ember #e0603a for danger
+   TYPE Cinzel (the game's own lettering) + Alegreya
+   LAYOUT screenshot full bleed, title bottom-left in its dark corner; bands below; phone stacks */
+:root{color-scheme:dark;--bg:#0a1019;--bg2:#101a27;--bg3:#16222f;--ink:#e6edf4;--mute:#a9b8c6;--frost:#d6e4f0;--lamp:#f2b04a;--lamp2:#ffd890;--ember:#e0603a;--line:#26364a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Alegreya,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,44px);color:var(--lamp2)}
+h3{font-size:20px;color:var(--frost)}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--lamp)}
+img{max-width:100%;display:block}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:4px;font:700 15px Cinzel,serif;text-decoration:none;border:1px solid var(--lamp);color:var(--bg);background:var(--lamp)}
+.btn.ghost{background:transparent;color:var(--lamp)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--lamp2);outline-offset:3px}
+.note{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(10,16,25,.92);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;align-items:center;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav .mark{font:900 20px Cinzel,serif;color:var(--lamp2);text-decoration:none;margin-right:auto}
+nav a{color:var(--frost);text-decoration:none}
+article{max-width:720px;margin:0 auto}
+article h1{font-size:clamp(34px,5vw,52px);color:var(--lamp2)}
+article h2{font-size:26px;margin-top:1.6em}
+.meta{color:var(--mute);font-size:15px;margin-bottom:2em}
+article ul{padding-left:20px}article li{margin:.3em 0}
+</style>
+<nav><div class="wrap"><a class="mark" href="index.html">Lampsworn</a><a href="index.html#systems">Systems</a><a href="index.html#roadmap">Roadmap</a><a href="devlog.html">Devlog</a></div></nav>
+<main class="band"><article>
+<h1>From prototype to pre-alpha</h1>
+<p class="meta">Devlog 1. December 2026.</p>
+<p>Lampsworn started as a question I kept asking myself after twenty years of Diablo, Path of Exile and Gothic: what if the thing that kept you alive was also the thing running out? A lantern. Light you can see draining. A dark that gets bolder as it does.</p>
+<p>The first version was a tiny browser prototype, just to see if the idea was fun. It was. Within a couple of days it moved into Godot 4, and since then it has gone through more than seventy builds.</p>
+<h2>What changed along the way</h2>
+<ul>
+<li><b>The name.</b> It started life as Lanternfall. That name was taken, so it became Lampsworn: the people who swear to carry the light.</li>
+<li><b>The world.</b> The early realms were straight roads. Now each realm is a hub with spokes: a crossroads, roads out to lighthouses and villages, and a master's arena sealed until you relight enough of the realm.</li>
+<li><b>The town.</b> Slopsville went from a handful of shops to a living town: snow on the roofs, lit windows, a crier, carolers, kids in a snowball fight, and nine projects you fund to rebuild it.</li>
+<li><b>The loot.</b> Legendary powers that change how you fight, armour sets, and champion packs that make every fight a little different.</li>
+<li><b>The secrets.</b> Lost villagers, caravan ambushes, buried caches only lantern light reveals, bricked-up alcoves, hidden cellars and sealed crypts.</li>
+</ul>
+<h2>What's next</h2>
+<p>The Steam page is in the works and a free Steam Playtest is planned for early 2027. Before that: stability, Steam achievements and cloud saves, and a proper first ten minutes for new players.</p>
+<p>Every Playtest build has an F8 key that sends me a note with a screenshot. If something breaks, feels bad or could be better, that's the fastest way to tell me. I read all of it.</p>
+<p>See you in the dark. Keep your lantern lit.</p>
+<p>Igor</p>
+</article></main>
+<footer style="padding:32px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:15px">Lampsworn. A game by Igor Anderson. lampsworn.com</footer>
+</body>
+</html>
