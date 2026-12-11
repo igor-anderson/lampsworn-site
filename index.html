@@ -377,13 +377,12 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   document.getElementById("realmList").innerHTML=realms.map((r,i)=>`<li style="--c:${r[3]}"><small>Realm ${i+1}</small><b>${esc(r[0])}</b><p>${esc(r[4])}</p><span>Circle: ${esc(r[1])}<br>Master: ${r[2]==="???"?"kept secret":esc(r[2])}</span></li>`).join("");
 
   const shots=[
-    ["img/town_0.jpg","Slopsville's market square at dusk. Every stall sells something you'll want."],
-    ["img/town_1.jpg","The square's great tree, lit for the longest night."],
-    ["img/realm_0.jpg","Out past the Gate, your lantern is all the light there is."],
-    ["img/realm_1.jpg","Champions lead packs with deadly affixes."],
-    ["img/realm_2.jpg","A relit lighthouse pushes the dark back."],
-    ["img/ui_0.jpg","Legendary powers and armour sets change how you fight."],
-    ["img/ui_1.jpg","The notice board: bounties and town projects."]
+    ["img/g_frost.jpg","Frostbound Reach: an ice build freezing a champion pack."],
+    ["img/g_bones.jpg","Bone Wastes: a Molten champion erupts when it dies. Step out of the ring."],
+    ["img/g_town_dusk.jpg","Slopsville's market square at dusk."],
+    ["img/g_town_tree.jpg","The square's great tree, lit for the longest night."],
+    ["img/g_town_night.jpg","Night in Slopsville, the one place the dark can't reach."],
+    ["img/g_ledger.jpg","The town ledger: projects that grow the last town."]
   ];
   const strip=document.getElementById("strip");
   strip.innerHTML=shots.map(s=>`<figure><img src="${s[0]}" alt="${esc(s[1])}" onerror="this.closest('figure').remove()"><figcaption>${esc(s[1])}</figcaption></figure>`).join("");
