@@ -77,7 +77,7 @@ nav .links a:hover{color:var(--lamp)}
 <nav><div class="wrap">
   <a class="mark" href="#top">Lampsworn</a>
   <div class="links">
-    <a href="#world">The world</a><a href="#play">How it plays</a><a href="#systems">Systems</a><a href="#realms">Realms</a><a href="#bestiary">Bestiary</a><a href="#gear">Gear</a><a href="#gallery">Screenshots</a><a href="#hall">Hall of Lights</a><a href="#roadmap">Roadmap</a><a href="#voice">Your voice</a><a href="#press">Press</a><a href="devlog.html">Devlog</a>
+    <a href="#world">The world</a><a href="#play">How it plays</a><a href="#systems">Systems</a><a href="#party">Party</a><a href="#town">Errandale</a><a href="#realms">Realms</a><a href="#bestiary">Bestiary</a><a href="#gear">Gear</a><a href="#gallery">Screenshots</a><a href="#hall">Hall of Lights</a><a href="#roadmap">Roadmap</a><a href="#voice">Your voice</a><a href="#faq">FAQ</a><a href="#press">Press</a><a href="devlog.html">Devlog</a>
   </div>
 </div></nav>
 
@@ -170,6 +170,12 @@ nav .links a:hover{color:var(--lamp)}
 .sys article h3{color:var(--lamp2);margin-bottom:.35em}
 .sys article p{font-size:16px;color:var(--mute);margin:0}
 .sys .big{font:900 clamp(30px,4vw,42px) Cinzel,serif;color:var(--lamp);float:right;margin:-4px 0 0 10px;line-height:1}
+.party .big{font-size:15px;letter-spacing:.12em;text-transform:uppercase;margin-top:2px}
+.party .note,.faq p{margin-top:18px}
+.sys .grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.faq details{border:1px solid rgba(255,255,255,.08);border-radius:8px;background:rgba(255,255,255,.02);padding:14px 18px;margin-top:12px;max-width:820px}
+.faq summary{cursor:pointer;font:700 17px Cinzel,serif;color:var(--lamp)}
+.faq details p{margin:10px 0 0}
 </style>
 <section class="band sys" id="systems"><div class="wrap">
   <h2>What's already in the game</h2>
@@ -201,6 +207,31 @@ nav .links a:hover{color:var(--lamp)}
 .rl p{font-size:15.5px;color:var(--ink);margin:.35em 0 .5em}
 .rl span{font-size:14px;color:var(--mute)}
 </style>
+<section class="band sys party" id="party"><div class="wrap">
+  <h2>Never alone in the dark</h2>
+  <p>Four companions live in Errandale. Each has a home, a trade and a favour to ask. See it through and they will follow you through the Gate: a party of five against whatever waits on the other side.</p>
+  <div class="grid">
+    <article><span class="big">Paladin</span><h3>Sir Aldric holds the line</h3><p>Lives at the Hall of Arms. Sword and shield, taunts, a shield wall when the pack closes in. Wants proof you can fight first.</p></article>
+    <article><span class="big">Archer</span><h3>Wren kites and volleys</h3><p>Drinks at the Drowned Rat. Keeps her distance and rains arrows on anything that rushes you. Needs hide for new bowstrings.</p></article>
+    <article><span class="big">Mage</span><h3>Isolde brings the storm</h3><p>Reads at the Archive. Elemental bolts, and a burst the moment enemies bunch up. Wants to know what a lit lighthouse does to the barrier.</p></article>
+    <article><span class="big">Healer</span><h3>Sister Maelis keeps you standing</h3><p>Tends the Chapel of the Long Light. Heals the party and smites when nobody needs her. Asks for meals for the families by the canal.</p></article>
+  </div>
+  <p class="note">Companions level with you, wear the gear you hand them, step out of boss telegraphs and talk among themselves. A live meter tracks everyone's damage, healing and threat, fight by fight. When one of them goes down in a fight, they get back up after a short while, so keep the fight going.</p>
+</div></section>
+
+<section class="band sys town" id="town"><div class="wrap">
+  <h2>Errandale, the last town</h2>
+  <p>Between runs you come home to a living town in the snow. It is not a menu: you walk it, and it changes as you fund it.</p>
+  <div class="grid">
+    <article><h3>People with lives</h3><p>Townsfolk have names, trades and opinions about what you just did out there. Step inside their homes and you will find them by the hearth.</p></article>
+    <article><h3>The smithy and the benches</h3><p>Turn ore, hide, cloth and wood into gear at five crafting benches. Crafted pieces can roll rarer than you expect.</p></article>
+    <article><h3>Fishing and farming</h3><p>Fish the river by the dock and plant Tobin's field. Crops grow in real time, so a run is a growing season. Cooked food heals and buffs.</p></article>
+    <article><h3>Horses</h3><p>The barrier took the last herd, but wild horses still graze past the wall. Calm one, bring it home, and Hamund will break it in. Press G to ride.</p></article>
+    <article><h3>The Drowned Rat and the notice board</h3><p>Mags pours the ale at the inn. By the market, the notice board holds the Town Ledger and the bounties: where you hear what is going wrong out there before you walk into it.</p></article>
+    <article><h3>Build it back</h3><p>Nine town projects, three tiers each: the forge, the lamps, the fountain, the inn, the chapel and more, raised from what you carry home.</p></article>
+  </div>
+</div></section>
+
 <section class="band realms" id="realms"><div class="wrap">
   <h2>Ten realms behind the Gate</h2>
   <p>Each realm is a hub-and-spoke wild: a crossroads at the centre, roads out to lighthouses, villages and secrets, and the master's arena sealed somewhere at the end of one spoke.</p>
@@ -300,10 +331,10 @@ nav .links a:hover{color:var(--lamp)}
   <h2>Roadmap</h2>
   <p>Dates are targets, not promises. Player feedback decides the order of everything after the Playtest.</p>
   <ol>
-    <li class="now"><span class="when">Now</span><h3>Pre-alpha</h3><ul><li>Core loop, 4 classes, 10 realms</li><li>Town upgrades, bounties, secrets</li><li>Crash reports and feedback tools</li></ul></li>
+    <li class="now"><span class="when">Now</span><h3>Pre-alpha</h3><ul><li>Core loop, 4 combat styles, 10 realms</li><li>Four companions, horses, fishing and farming</li><li>Town upgrades, bounties, secrets</li><li>Crash reports and feedback tools</li></ul></li>
     <li><span class="when">Early 2027</span><h3>Steam Playtest</h3><ul><li>Free, in waves of players</li><li>Steam achievements and cloud saves</li><li>Hall of Lights Season 0</li></ul></li>
     <li><span class="when">After the Playtest</span><h3>Early Access</h3><ul><li>Easy online co-op</li><li>Full controller menus and Steam Deck support</li><li>Balance from your feedback</li></ul></li>
-    <li><span class="when">Later</span><h3>Beyond the barrier</h3><ul><li>Mounted travel between realms</li><li>Realms past the Seal</li><li>Mac version</li></ul></li>
+    <li><span class="when">Later</span><h3>Beyond the barrier</h3><ul><li>More companions and their stories</li><li>Realms past the Seal</li><li>Mac version</li></ul></li>
   </ol>
 </div></section>
 
@@ -361,6 +392,27 @@ nav .links a:hover{color:var(--lamp)}
 footer{padding:32px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:15px}
 footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </style>
+<section class="band faq" id="faq"><div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>What does the Playtest cost?</summary><p>Nothing. The Steam Playtest is free. Pricing for Early Access will be announced before it launches.</p></details>
+  <details><summary>When can I play?</summary><p>The Steam Playtest is planned for early 2027, opening in waves. Sign up for playtest access on this page or join the Discord to hear first.</p></details>
+  <details><summary>Is there multiplayer?</summary><p>Today you play solo with up to four AI companions. Easy online co-op is planned for Early Access.</p></details>
+  <details><summary>Which platforms?</summary><p>Windows PC first. Full controller menus and Steam Deck support come after the Playtest, Mac later.</p></details>
+  <details><summary>Can I use a controller?</summary><p>Yes in combat. Some menus still need a mouse during the Playtest.</p></details>
+  <details><summary>Will my Playtest progress carry over?</summary><p>Plan on a fresh start. Playtest saves may be reset between builds while the game is balanced.</p></details>
+  <details><summary>What data does the Playtest send?</summary><p>Crash reports and the bug notes you send with F8, with your build number and where you were in the game. No names or emails. See the <a href="privacy.html">privacy page</a>.</p></details>
+  <details><summary>Is there gore?</summary><p>Yes. Creatures and heroes can lose limbs and bleed. Gore can be turned off in Settings.</p></details>
+</div></section>
+
+<section class="band sys req" id="requirements"><div class="wrap">
+  <h2>System requirements</h2>
+  <p>Provisional. They will firm up as the Playtest reports come in.</p>
+  <div class="grid two">
+    <article><h3>Minimum</h3><p>Windows 10 64-bit<br>4-core CPU<br>8 GB RAM<br>GPU with Vulkan or DirectX 12 support, 2 GB VRAM (GTX 1050 / RX 560 class)<br>2 GB free space</p></article>
+    <article><h3>Recommended</h3><p>Windows 10 or 11 64-bit<br>6-core CPU<br>16 GB RAM<br>GTX 1660 / RX 5600 class or better, 4 GB VRAM<br>SSD with 2 GB free</p></article>
+  </div>
+</div></section>
+
 <section class="band press" id="press"><div class="wrap">
   <h2>Press kit</h2>
   <div class="scroll"><table>
