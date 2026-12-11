@@ -51,6 +51,7 @@ img{max-width:100%;display:block}
 .signup{margin-top:22px}.signup label{display:block;margin-bottom:8px;opacity:.9}
 .su-row{display:flex;gap:10px;flex-wrap:wrap}.su-row input{flex:1 1 220px;padding:12px 14px;border-radius:6px;border:1px solid rgba(232,190,110,.45);background:rgba(0,0,0,.35);color:inherit;font:inherit}
 .su-row input:focus{outline:2px solid #e8be6e;outline-offset:1px}.su-msg{color:#e8be6e;margin-top:10px}
+.masters-h{margin-top:34px}.masters{max-width:62ch;opacity:.92}
 </style>
 </head>
 <body>
@@ -208,17 +209,23 @@ nav .links a:hover{color:var(--lamp)}
 </style>
 <section class="band beasts" id="bestiary"><div class="wrap">
   <h2>What waits in the dark</h2>
-  <p>Every creature you kill fills a page of the bestiary, written in the words of the townsfolk who survived them.</p>
+  <p>More than thirty creatures across ten realms, and champions that roll deadly affixes on top. Every one you kill fills a page of the bestiary, written in the words of the townsfolk who survived them.</p>
   <div class="grid">
-    <figure><figcaption>The Drowned</figcaption><p>"The harbor dead. They walk because the tide won't keep them."</p></figure>
-    <figure><figcaption>Lantern Thieves</figcaption><p>"Living men gone feral in the dark. They crave your oil."</p></figure>
-    <figure><figcaption>Bone Brutes</figcaption><p>"What the barrier makes of soldiers. Heavy, slow, angry."</p></figure>
-    <figure><figcaption>Wisps</figcaption><p>"Made of darkness. Only lantern light makes them solid."</p></figure>
-    <figure><figcaption>Golems</figcaption><p>"Stone given a grudge. Hit it from behind; the front is all armour."</p></figure>
-    <figure><figcaption>Slimes</figcaption><p>"It splits when you cut it. Burn it instead."</p></figure>
-    <figure><figcaption>Skulls</figcaption><p>"A skull that remembers laughing. It drinks your light."</p></figure>
-    <figure><figcaption>The Drowned King</figcaption><p>"Master of the harbor. He holds the Tide Shard."</p></figure>
+    <figure><figcaption>Goblin Wick-Thieves</figcaption><p>"Goblins that live on stolen light. They snatch oil from your lantern and run for the dark."</p></figure>
+    <figure><figcaption>Drowned Goblins</figcaption><p>"The tide gave them back. They walk the harbor shore in patrols."</p></figure>
+    <figure><figcaption>Barnacle Brutes</figcaption><p>"Giants crusted in shell. Slow and armored, and the ground shakes when they swing."</p></figure>
+    <figure><figcaption>Tide Warlocks</figcaption><p>"Horned casters that raise the dead around them. Kill the warlock first."</p></figure>
+    <figure><figcaption>Bloated Snapjaws</figcaption><p>"They grab and hold, then burst into a cloud of rot when they fall."</p></figure>
+    <figure><figcaption>Bilge Kobolds</figcaption><p>"Small, quick and never alone. They swarm and go for your back."</p></figure>
+    <figure><figcaption>Gaunt Lycans</figcaption><p>"They hunt as a pack. The others circle while one goes in."</p></figure>
+    <figure><figcaption>Lantern Sprites</figcaption><p>"They feed on light. They drink your oil and blink away when your lantern finds them."</p></figure>
+    <figure><figcaption>Rockfist Guardians</figcaption><p>"All armor in front. Get behind them."</p></figure>
+    <figure><figcaption>Rot Stumplings</figcaption><p>"Cut one and it splinters into smaller ones."</p></figure>
+    <figure><figcaption>Crag Cyclops</figcaption><p>"One eye, one club, one idea. Stay out of its reach."</p></figure>
+    <figure><figcaption>Horned Reavers</figcaption><p>"Satyr warlords who lead the goblin gangs into battle."</p></figure>
   </div>
+  <h3 class="masters-h">The realm masters</h3>
+  <p class="masters">Each realm is ruled by a master who guards one shard of the Lantern Seal: The Drowned King, The Cinder Matriarch, The Hollow Warden, The Ossuary Titan, The Ledger Wyrm, The Briar Colossus, The Bog Hag Mother, The Storm Herald, The Bound Saint, and Hollis the Furnace.</p>
 </div></section>
 <style>
 .gal{background:#070b12}
@@ -302,7 +309,7 @@ nav .links a:hover{color:var(--lamp)}
       <span class="btn ghost" aria-disabled="true">Steam page: coming soon</span>
       <a class="btn" href="https://discord.gg/SqKneypVB7">Join the Discord</a>
     </div>
-    <form hidden class="signup" id="signup" action="https://app.kit.com/forms/KIT_FORM_ID/subscriptions" method="post">
+    <form class="signup" id="signup" action="https://app.kit.com/forms/10318030/subscriptions" method="post">
       <label for="su-email">Get an email when the free Playtest opens. No spam, a few emails a year.</label>
       <div class="su-row">
         <input id="su-email" name="email_address" type="email" required placeholder="you@example.com" autocomplete="email">
