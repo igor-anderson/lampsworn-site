@@ -187,12 +187,12 @@ nav .links a:hover{color:var(--lamp)}
     <article><span class="big">5</span><h3>Armour sets</h3><p>Lamplighter's Vigil, Tidewarden's Plate, Fogstalker's Garb, Emberweave and Saint's Mercy, with 2-piece and 4-piece bonuses.</p></article>
     <article><span class="big">9</span><h3>Professions</h3><p>Woodcutting, Mining, Skinning and Harvesting feed Blacksmithing, Leatherworking, Tailoring, Jewelcrafting and Fletching. Fishing and farming too.</p></article>
     <article><span class="big">27</span><h3>Town upgrades</h3><p>Nine town projects, three tiers each. Fund them and watch the forge, lamps, fountain, inn and chapel actually get built.</p></article>
-    <article><h3>Champions</h3><p>Pack leaders roll affixes: Frenzied, Stoneskin, Undying, Molten, Stormcaller, Frostbound, and the Lantern-eater that drinks your oil.</p></article>
+    <article><h3>Champions</h3><p>Pack leaders roll one or two of thirteen affixes. Frenzied, Stoneskin, Undying, Molten, Stormcaller and Frostbound. Vampiric ones heal when they hit you, Blinking ones step out of the air behind you, Plaguebearers leave rot where they walk, Brood split in two when they die, Warded ones raise a shield you have to wait out, Thorned ones hurt you back. And the Lantern-eater drinks your oil.</p></article>
     <article><h3>Living realms</h3><p>Lost villagers to lead home, caravans under attack, buried caches only your lantern reveals, bricked-up alcoves, hidden cellars and sealed crypts.</p></article>
     <article><h3>The Deep</h3><p>Past depth 10 every realm rolls modifiers that bend the rules. How deep can you go before the light gives out?</p></article>
     <article><h3>A town that remembers</h3><p>Shopkeepers comment on your gear and kills, a crier reads the news, rescued villagers move into town, and bounties refresh on the board.</p></article>
     <article><h3>Horses and companions</h3><p>Tame a wild horse out past the wall and ride it home. Hire mercenaries, kit them out from your own bag, and hear them bark at what you're doing.</p></article>
-    <article><h3>Co-op</h3><p>Play with a friend. Network co-op is in early testing now; easy online play is on the roadmap.</p></article>
+    <article><h3>Co-op</h3><p>Play with a friend. Host or join from the Co-op menu, and games on your home network show up on their own. Network co-op is in early testing now; easy online play through Steam is on the roadmap.</p></article>
   </div>
 </div></section>
 
@@ -221,13 +221,15 @@ nav .links a:hover{color:var(--lamp)}
 
 <section class="band sys town" id="town"><div class="wrap">
   <h2>Errandale, the last town</h2>
-  <p>Between runs you come home to a living town in the snow. It is not a menu: you walk it, and it changes as you fund it.</p>
+  <p>Between runs you come home to a living town in the snow, behind castle walls. It is not a menu: you walk it, it keeps its own hours, and it changes as you fund it.</p>
   <div class="grid">
-    <article><h3>People with lives</h3><p>Townsfolk have names, trades and opinions about what you just did out there. Step inside their homes and you will find them by the hearth.</p></article>
+    <article><h3>People with lives</h3><p>Stop anyone in the street for news, directions or gossip about their part of town. Kids play tag in the square, carts and stalls fill the lanes, and after dark most folk head home while the pubs fill up. Step inside their homes and you will find them by the hearth.</p></article>
+    <article><h3>Walls and gates</h3><p>Errandale is a fort: curtain walls with round towers, a wall-walk, torches and banners, and a gatehouse on the South Gate. Past the walls, snow and forest run off to the hills.</p></article>
+    <article><h3>Trainers who teach</h3><p>Every trainer introduces themselves, explains their craft, gives tips and advice, and hands out tasks that pay in gold and experience.</p></article>
     <article><h3>The smithy and the benches</h3><p>Turn ore, hide, cloth and wood into gear at five crafting benches. Crafted pieces can roll rarer than you expect.</p></article>
-    <article><h3>Fishing and farming</h3><p>Fish the river by the dock and plant Tobin's field. Crops grow in real time, so a run is a growing season. Cooked food heals and buffs.</p></article>
+    <article><h3>Fishing and farming</h3><p>Fish the rivers and plant Tobin's field. Crops grow in real time, so a run is a growing season. Cooked food heals and buffs.</p></article>
     <article><h3>Horses</h3><p>The barrier took the last herd, but wild horses still graze past the wall. Calm one, bring it home, and Hamund will break it in. Press G to ride.</p></article>
-    <article><h3>The Drowned Rat and the notice board</h3><p>Mags pours the ale at the inn. By the market, the notice board holds the Town Ledger and the bounties: where you hear what is going wrong out there before you walk into it.</p></article>
+    <article><h3>The Drowned Rat and the notice board</h3><p>Mags pours the ale at the Drowned Rat, with a bar, dancing and a back room upstairs. By the market, the notice board holds the Town Ledger and the bounties: where you hear what is going wrong out there before you walk into it.</p></article>
     <article><h3>Build it back</h3><p>Nine town projects, three tiers each: the forge, the lamps, the fountain, the inn, the chapel and more, raised from what you carry home.</p></article>
   </div>
 </div></section>
@@ -276,6 +278,18 @@ nav .links a:hover{color:var(--lamp)}
 .gal .ctl{display:flex;gap:10px;margin-top:12px}
 .gal button{min-width:48px;min-height:44px;border-radius:4px;border:1px solid var(--line);background:var(--bg2);color:var(--frost);font:700 18px Cinzel,serif;cursor:pointer}
 .gal button:hover{border-color:var(--lamp)}
+.gal .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.gal .tabs button{min-height:38px;padding:0 14px;font-size:14px}
+.gal .tabs button.on{border-color:var(--lamp);color:var(--lamp)}
+.gal .ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:18px}
+.gal .ggrid figure{margin:0;cursor:zoom-in}
+.gal .ggrid figcaption{font-size:14px}
+.gal .ggrid img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:4px}
+.gal .lb{position:fixed;inset:0;z-index:99;background:rgba(3,5,9,.94);display:flex;align-items:center;justify-content:center;gap:10px;padding:20px}
+.gal .lb[hidden]{display:none}
+.gal .lb figure{margin:0;max-width:min(1500px,86vw)}
+.gal .lb img{aspect-ratio:auto;object-fit:contain;max-height:80vh}
+.gal .lb .x{position:absolute;top:16px;right:20px}
 </style>
 <section class="band gear" id="gear"><div class="wrap">
   <h2>Gear worth the risk</h2>
@@ -296,13 +310,15 @@ nav .links a:hover{color:var(--lamp)}
 <section class="band gal" id="gallery"><div class="wrap">
   <h2>Screenshots</h2>
   <p class="note">Captured in the current pre-alpha build. Things will look better as development continues.</p>
-  <div class="strip" id="strip" tabindex="0" aria-label="Screenshots, scroll sideways"></div>
-  <div class="ctl"><button id="prev" aria-label="Previous screenshot">&#8249;</button><button id="next" aria-label="Next screenshot">&#8250;</button></div>
+  <div class="tabs" id="galTabs" role="tablist"></div>
+  <div class="ggrid" id="strip"></div>
+  <div class="lb" id="lb" hidden><button class="x" id="lbX" aria-label="Close">&#215;</button><button class="lp" id="lbP" aria-label="Previous">&#8249;</button><figure><img id="lbI" alt=""><figcaption id="lbC"></figcaption></figure><button class="ln" id="lbN" aria-label="Next">&#8250;</button></div>
 </div></section>
 
 <style>
 .hall{background:var(--bg2)}
-.boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.boards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+@media(max-width:900px){.boards{grid-template-columns:minmax(0,1fr)}}
 .board{background:var(--bg3);border:1px solid var(--line);border-radius:6px;padding:18px 18px 8px}
 .board h3{font-size:17px;color:var(--lamp2)}
 .board ol{margin:0;padding:0;list-style:none}
@@ -312,7 +328,7 @@ nav .links a:hover{color:var(--lamp)}
 </style>
 <section class="band hall" id="hall"><div class="wrap">
   <h2>Hall of Lights</h2>
-  <p>The game already keeps your personal bests: deepest realm, longest kill streak, hardest hit and fastest realm-master kills. With the Steam Playtest they go global as Season 0. Until then, every slot is waiting for a name.</p>
+  <p>Old-school high scores. Rank by total level and total experience, or by any single skill, from Melee and Magic to Fishing and Farming. The first keeper to reach the level cap in each skill is written into the Hall for good, beside the deepest realm, longest kill streak and hardest hit. The game keeps these on your PC today. With the Steam Playtest they go global as Season 0. Until then, every slot is waiting for a name.</p>
   <div class="boards" id="boards"></div>
 </div></section>
 
@@ -460,14 +476,25 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
     ["img/g_town_tree.jpg","The square's great tree, lit for the longest night."],
     ["img/g_town_night.jpg","Night in Errandale, the one place the dark can't reach."]
   ];
-  const strip=document.getElementById("strip");
-  strip.innerHTML=shots.map(s=>`<figure><img src="${s[0]}" alt="${esc(s[1])}" onerror="this.closest('figure').remove()"><figcaption>${esc(s[1])}</figcaption></figure>`).join("");
-  const step=d=>{const f=strip.querySelector("figure");if(!f)return;strip.scrollBy({left:d*(f.offsetWidth+14),behavior:"smooth"})};
-  document.getElementById("prev").addEventListener("click",()=>step(-1));
-  document.getElementById("next").addEventListener("click",()=>step(1));
-  strip.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+  const strip=document.getElementById("strip"),tabs=document.getElementById("galTabs");
+  const cats=["All",...new Set(shots.map(x=>x[2]||"World"))];
+  let cur=[],ix=0;
+  const lb=document.getElementById("lb"),lbI=document.getElementById("lbI"),lbC=document.getElementById("lbC");
+  const show=i=>{ix=(i+cur.length)%cur.length;lbI.src=cur[ix][0];lbI.alt=cur[ix][1];lbC.textContent=cur[ix][1];lb.hidden=false};
+  const render=c=>{cur=shots.filter(x=>c==="All"||(x[2]||"World")===c);
+    strip.innerHTML=cur.map((x,i)=>`<figure data-i="${i}"><img loading="lazy" src="${x[0]}" alt="${esc(x[1])}"><figcaption>${esc(x[1])}</figcaption></figure>`).join("");
+    tabs.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.c===c))};
+  tabs.innerHTML=cats.map(c=>`<button data-c="${c}" role="tab">${c}</button>`).join("");
+  tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)render(b.dataset.c)});
+  strip.addEventListener("click",e=>{const f=e.target.closest("figure");if(f)show(+f.dataset.i)});
+  document.getElementById("lbX").onclick=()=>lb.hidden=true;
+  document.getElementById("lbP").onclick=()=>show(ix-1);
+  document.getElementById("lbN").onclick=()=>show(ix+1);
+  lb.addEventListener("click",e=>{if(e.target===lb)lb.hidden=true});
+  document.addEventListener("keydown",e=>{if(lb.hidden)return;if(e.key==="Escape")lb.hidden=true;if(e.key==="ArrowRight")show(ix+1);if(e.key==="ArrowLeft")show(ix-1)});
+  render("All");
 
-  const boards=[["Deepest realm","depth"],["Longest kill streak","kills"],["Hardest hit","damage"],["Fastest Drowned King","time"]];
+  const boards=[["Overall (total level)","level"],["First to the cap","date"],["Deepest realm","depth"],["Longest kill streak","kills"],["Hardest hit","damage"],["Fastest Drowned King","time"]];
   document.getElementById("boards").innerHTML=boards.map(b=>`<div class="board"><h3>${esc(b[0])}</h3><ol>${[1,2,3,4,5].map(n=>`<li><b>${n}.</b><span class="empty">Unclaimed</span><span>${esc(b[1])}</span></li>`).join("")}</ol></div>`).join("");
 }
 </script>
